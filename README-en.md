@@ -9,6 +9,8 @@ Forked from [sakethpathike/Otic](https://github.com/sakethpathike/Otic)
 
 > [!NOTE]
 > If you're on Termux, try `LD_PRELOAD=/system/lib64/libOpenSLES.so pulseaudio --start` first. If `pactl load-module module-sles-source` works, you don't need this fork at all.
+>
+> Update: The linking issue has been officially fixed, so `module-sles-source` should now work properly. You can also try the `pipewire` branch of [leefm0204/pipewire-termux-proot](https://github.com/leefm0204/pipewire-termux-proot).
 
 OticLocal lets you stream your Android device's microphone input to the local loopback using
 `ServerSocket` and Foreground Service.
